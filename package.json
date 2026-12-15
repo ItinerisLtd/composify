@@ -21,12 +21,10 @@
   "bugs": "https://github.com/itinerisltd/composify/issues",
   "dependencies": {
     "@oclif/core": "^5.0.0",
-    "@oclif/plugin-help": "^7.0.6",
     "chalk": "^6.0.0",
     "execa": "^10.2.1",
     "fs-extra": "^11.3.0",
     "globby": "^16.0.0",
-    "replace-in-file": "^9.0.0",
     "tmp": "^0.2.3"
   },
   "devDependencies": {
