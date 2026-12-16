@@ -20,31 +20,31 @@
   },
   "bugs": "https://github.com/itinerisltd/composify/issues",
   "dependencies": {
-    "@oclif/core": "^5.0.0",
-    "chalk": "^6.0.0",
-    "execa": "^10.2.1",
-    "fs-extra": "^11.3.0",
-    "globby": "^16.0.0",
-    "tmp": "^0.2.3"
+    "@oclif/core": "5.1.17",
+    "chalk": "6.0.1",
+    "execa": "10.2.1",
+    "fs-extra": "11.4.1",
+    "globby": "16.2.4",
+    "tmp": "0.2.7"
   },
   "devDependencies": {
-    "@eslint/compat": "^2",
-    "@oclif/prettier-config": "^0.2.1",
-    "@oclif/test": "^5.0.3",
-    "@types/chai": "^5",
-    "@types/fs-extra": "^11.0.4",
-    "@types/mocha": "^10.0.10",
-    "@types/node": "^26",
-    "@types/tmp": "^0.2.6",
-    "chai": "^6",
-    "eslint": "^10.14.0",
-    "eslint-config-oclif": "^7.1.10",
-    "eslint-config-prettier": "^10",
-    "mocha": "^12",
-    "oclif": "^6.0.15",
-    "shx": "^0.4.0",
-    "ts-node": "^10",
-    "typescript": "^6"
+    "@eslint/compat": "2.1.1",
+    "@oclif/prettier-config": "0.2.2",
+    "@oclif/test": "5.0.3",
+    "@types/chai": "5.2.3",
+    "@types/fs-extra": "11.0.4",
+    "@types/mocha": "10.0.10",
+    "@types/node": "26.6.11",
+    "@types/tmp": "0.2.6",
+    "chai": "6.3.0",
+    "eslint": "10.16.0",
+    "eslint-config-oclif": "7.1.11",
+    "eslint-config-prettier": "10.1.9",
+    "mocha": "12.0.3",
+    "oclif": "6.0.19",
+    "shx": "0.4.0",
+    "ts-node": "10.9.2",
+    "typescript": "6.0.3"
   },
   "engines": {
     "node": ">=22.13"
@@ -83,7 +83,17 @@
     "prepack": "oclif manifest && oclif readme",
     "test": "mocha",
     "version": "oclif readme && git add README.md",
-    "pretest": "tsc -p test"
+    "pretest": "tsc -p test",
+    "prepublishOnly": "npm run verify-release",
+    "verify-release": "./scripts/verify-release.sh"
   },
-  "types": "dist/index.d.ts"
+  "types": "dist/index.d.ts",
+  "bundleDependencies": [
+    "@oclif/core",
+    "chalk",
+    "execa",
+    "fs-extra",
+    "globby",
+    "tmp"
+  ]
 }

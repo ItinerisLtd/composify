@@ -84,6 +84,8 @@ The solution / what `composify` does:
 
 `$ npx @itinerisltd/composify` just works! No installation required.
 
+The command line is the only documented interface.
+
 ## Usage
 
 ```sh-session
